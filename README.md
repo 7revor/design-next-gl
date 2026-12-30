@@ -1,3 +1,5 @@
+> **已冻结（2026-12-30）**：代码已并入 [design-next](https://github.com/7revor/design-next/tree/monorepo) 的 `packages/gl`，请在那里修改。本仓库只用于回滚，不再接受提交。
+
 # Vue 3 + Typescript + Vite
 
 This template should help get you started developing with Vue 3 and Typescript in Vite.
